@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">login-app</string>
+
+    <string name="login_page">Login Page</string>
+    <string name="username_hint">Enter Username</string>
+    <string name="password_hint">Enter Password</string>
+    <string name="login">Login</string>
+    <string name="reset">Reset</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="not_registered">Not registered?</string>
+    <string name="register">Register Here</string>
+
+    <string name="forgot_password_title">Forgot Password</string>
+    <string name="email_hint">Enter your username or email</string>
+    <string name="next">Next</string>
+
+    <string name="reset_password_title">Reset Password</string>
+    <string name="new_password">New Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="save">Save</string>
+
+    <string name="register_title">Register</string>
+    <string name="hint_username">Enter Username</string>
+    <string name="hint_password">Enter Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="btn_register">Register</string>
+
+
+
+    <string name="welcome_message">Welcome!</string>
+</resources>
